@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="boots/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <div class="w-75 mx-auto py-5">
+        <h3 class="fw-bolder">product</h3>
+
+        <label for="productNameInput">product name</label>
+        <input type="text" class="form-control mb-3" id="productNameInput">
+
+        <label for="productPriceInput">product price</label>
+        <input type="number" class="form-control mb-3" id="productPriceInput">
+
+        <label for="productDescInput">product desc</label>
+        <input type="text" class="form-control mb-3" id="productDescInput">
+
+        <label for="productcatInput">product cat</label>
+        <input type="text" class="form-control mb3" id="productCatInput">
+
+        <button class="btn btn-outline-info mt-3" onclick="addProduct();">add product</button>
+    </div>
+
+    <div class="w-75 mx-auto">
+        <label for="search">search</label><br>
+        <input type="text" id="search" class="w-75 form-control" placeholder="search by name"
+            oninput="search(this.value)">
+    </div>
+
+    <table class="table w-75 mx-auto mb-3">
+        <thead>
+            <th>productName</th>
+            <th>productPrice</th>
+            <th>productDesc</th>
+            <th>productCat</th>
+            <th>update</th>
+            <th>delete</th>
+        </thead>
+        <tbody id="tBody">
+            
+        </tbody>
+    </table>
+    <script src="main.js"></script>
+</body>
+
+</html>
+
+
